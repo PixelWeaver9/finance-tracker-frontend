@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Personal Finance Tracker" />
+    
+    <!-- Tailwind CSS dengan konfigurasi glassmorphism -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            backdropBlur: {
+              xs: '2px',
+              sm: '4px',
+              md: '12px',
+              lg: '16px',
+              xl: '24px',
+            }
+          }
+        }
+      }
+    </script>
+    <style type="text/tailwindcss">
+      @layer utilities {
+        .backdrop-blur-md { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+        .bg-white\/5  { background-color: rgba(255,255,255,0.05); }
+        .bg-white\/10 { background-color: rgba(255,255,255,0.10); }
+        .bg-white\/15 { background-color: rgba(255,255,255,0.15); }
+        .bg-white\/20 { background-color: rgba(255,255,255,0.20); }
+        .bg-black\/70 { background-color: rgba(0,0,0,0.70); }
+        .border-white\/10 { border-color: rgba(255,255,255,0.10); }
+        .border-white\/15 { border-color: rgba(255,255,255,0.15); }
+        .border-white\/20 { border-color: rgba(255,255,255,0.20); }
+        .border-white\/30 { border-color: rgba(255,255,255,0.30); }
+        .text-white\/30 { color: rgba(255,255,255,0.30); }
+        .text-white\/40 { color: rgba(255,255,255,0.40); }
+        .text-white\/50 { color: rgba(255,255,255,0.50); }
+        .text-white\/60 { color: rgba(255,255,255,0.60); }
+        .text-white\/70 { color: rgba(255,255,255,0.70); }
+        .text-white\/80 { color: rgba(255,255,255,0.80); }
+        .hover\:bg-white\/5:hover  { background-color: rgba(255,255,255,0.05); }
+        .hover\:bg-white\/10:hover { background-color: rgba(255,255,255,0.10); }
+        .hover\:bg-white\/20:hover { background-color: rgba(255,255,255,0.20); }
+        .hover\:text-white:hover   { color: rgba(255,255,255,1); }
+        .hover\:border-white\/30:hover { border-color: rgba(255,255,255,0.30); }
+        .from-slate-900  { --tw-gradient-from: #0f172a; }
+        .via-indigo-950  { --tw-gradient-via: #1e1b4b; }
+        .to-slate-900    { --tw-gradient-to: #0f172a; }
+        .bg-slate-900    { background-color: #0f172a; }
+        .bg-indigo-950   { background-color: #1e1b4b; }
+        .shadow-indigo-500\/20 { box-shadow: 0 4px 6px -1px rgba(99,102,241,0.20); }
+        .shadow-indigo-500\/30 { box-shadow: 0 10px 15px -3px rgba(99,102,241,0.30); }
+        .shadow-indigo-500\/40 { box-shadow: 0 20px 25px -5px rgba(99,102,241,0.40); }
+        .shadow-indigo-500\/50 { box-shadow: 0 25px 50px -12px rgba(99,102,241,0.50); }
+        .shadow-emerald-500\/20 { box-shadow: 0 10px 15px -3px rgba(16,185,129,0.20); }
+        .shadow-emerald-500\/30 { box-shadow: 0 10px 15px -3px rgba(16,185,129,0.30); }
+        .shadow-rose-500\/20 { box-shadow: 0 10px 15px -3px rgba(244,63,94,0.20); }
+        .bg-rose-500\/10    { background-color: rgba(244,63,94,0.10); }
+        .bg-rose-500\/20    { background-color: rgba(244,63,94,0.20); }
+        .bg-emerald-500\/10 { background-color: rgba(16,185,129,0.10); }
+        .bg-emerald-500\/20 { background-color: rgba(16,185,129,0.20); }
+        .bg-indigo-500\/10  { background-color: rgba(99,102,241,0.10); }
+        .bg-indigo-500\/20  { background-color: rgba(99,102,241,0.20); }
+        .text-emerald-300 { color: #6ee7b7; }
+        .text-emerald-400 { color: #34d399; }
+        .text-rose-300 { color: #fda4af; }
+        .text-rose-400 { color: #fb7185; }
+        .text-indigo-300 { color: #a5b4fc; }
+        .text-indigo-400 { color: #818cf8; }
+        .border-rose-500   { border-color: #f43f5e; }
+        .border-emerald-500 { border-color: #10b981; }
+        .border-indigo-500  { border-color: #6366f1; }
+        .hover\:bg-rose-500\/20:hover    { background-color: rgba(244,63,94,0.20); }
+        .hover\:bg-indigo-500\/20:hover  { background-color: rgba(99,102,241,0.20); }
+        .blur-sm { filter: blur(4px); }
+        .backdrop-blur-sm { backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
+      }
+    </style>
+    
+    <title>Finance Tracker</title>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
